@@ -9,6 +9,7 @@ We’re a web development and digital marketing team based in HSR Layout, Bengal
 | Service | What we deliver |
 | --- | --- |
 | Web and app development | WordPress websites, Shopify stores and custom apps |
+| Business software | Enterprise resource planning (ERP), customer relationship management (CRM) and HR management systems (HRMS) |
 | Search engine optimization | Content and site improvements that help customers find your business in search results |
 | Paid advertising | Google and Meta campaigns with reporting on spend and results |
 | Content and social media | Content plans and social posts that encourage customers to get in touch |
